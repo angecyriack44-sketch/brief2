@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{ 
+    scroll-behavior: smooth;
+}
+
+a{
+    color:black;
+    transition: 0.5 ease;
+}
+
+a:hover{
+    color:#22710A;
+}
+
+header{
+    background-color: #a0ea89;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+header img{
+    width: 90px;
+}
+
+.texte h1{
+    font-family: 'Irish Grover', cursive;
+    margin-bottom:10px;
+    color:#22710A;
+}
+
+form{
+    border: 1px solid #555;
+    border-radius:20px;
+    background-color:#F4FBF4;
+    padding:20px;
+}
+
+.c{
+    display:flex;
+    justify-content: space-between;
+    gap:30px;
+    margin-bottom:20px;
+}
+
+.c_un, .c_deux {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+label{
+    display:block;
+    font-weight:bold;
+    font-size:20px;
+    margin-bottom:10px;
+}
+
+input, select, textarea{
+    width:100%;
+    padding:20px;
+    border:none;
+    border-radius:10px;
+    font-size:20px;
+    background-color:white;
+    margin-bottom:20px;
+}
+
+textarea{
+    height:80px;
+}
+
+#registre {
+    background-color: #F4FBF4;
+    border-radius: 20px;
+    padding: 20px;
+    font-size: 18px;
+}
+
+.bouton{
+    display:flex;
+    justify-content:space-between;
+    gap:30px;
+    margin-top:30px;
+    margin-bottom:30px;
+    font-size:20px;
+}
+
+.bouton button{
+    background-color:#D9D9D9;
+    border-radius:5px;
+    padding:20px;
+    transition:0.5 ease;
+}
+
+.bouton button:hover{
+    background-color: #22710A;
+}
+
+footer{
+    background-color: #a0ea89;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+footer img{
+    width: 90px;
+}
+
+footer p{
+    font-size:20px;
+    font-family: 'Irish Grover', cursive;
+}
