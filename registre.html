@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="registre.css">
+     <title>DIGITAL NURSERY</title>
+</head>
+<body>
+    <header>
+        <img src="./image/WhatsApp Image 2026-12-01 at 14.01.11.jpeg" alt="logo de la page">
+        <p>Accueil /Parcours / Relevé agri</p> 
+        <hr>
+    </header>
+    <main>
+        <section class="texte" id="texte">
+             <h3><strong>. Carnet de terrain</strong></h3>
+             <h1><strong>Observer. Mesurer.Comprendre.</strong></h1>
+             <p>Consignez une mesure d’humidité et son contexte.<br>
+                Une valeur seule ne suffit pas:<br>
+                la culture, le substrat et<br>
+                vos observations lui donnent du sens.<br>
+            </p>
+        </section>
+        <section>
+           
+            <form>
+                <p>Qui observe et quand?</p><br>
+                <div class="c">
+                    <div class="c_un">
+                        <label for="date">DATE:</label>
+                        <input type="date" id="date" name="date">
+
+                        <label for="nom">NOM/PRENOM:</label>
+                        <input type="text" id="nom" name="nom_prenom">
+
+                        <label for="support">SUPPORT DE CULTURE:</label>
+                        <select id="support">
+                            <option value="">Choisir un support</option>
+                            <option>Godet réutilisable</option>
+                            <option>Godet biodégradable</option>
+                            <option>Plaque alvéolée</option>
+                            <option>Pleine terre</option>
+                            <option>autre</option>
+                        </select>
+
+                        <label for="capteur">CAPTEURS UTILISES</label>
+                        <input type="text" id="capteur" name="capteurs_utilisés">
+
+                        <label for="temperature">TEMPERATURE (°C)</label>
+                        <input type="number" id="temperature" name="temperature" min="00" max="100" step="0.1">
+
+                        <label for="observation">OBSERVATION TERRAIN (facultatif)</label>
+                        <textarea type="text" id="observation"></textarea>
+                    </div>
+                    <div class="c_deux">
+                        <label for="heure">HEURE</label>
+                        <input type="time" id="heure" name="heure">
+
+                        <label for="variete">VARIETE D'AUBERGINES</label>
+                        <input type="text" id="variete" name="variete_d'aubergine">
+
+                        <label for="substrat">TYPE DE SUBSTRAT</label>
+                        <input type="text" id="substrat" name="type de substrat">
+
+                        <label for="humidite">HUMIDITE (%)</label>
+                        <input type="number" id="humidite" name="humidite" min="00" max="100" step="1">
+                    </div>
+                </div>
+            </form>
+
+            <div class="bouton">
+                <button type="button" id="verifier">VERIFIER MON RELEVE</button>
+                <a href="#texte">RETOUR EN HAUT</a>
+                <a href="accueil.html">&larr;retour au menu</a>
+            </div>
+            <p id="resultat_du_releve"></p>
+            <div id="registre"></div>
+        </section>
+    </main>
+     <footer>
+        <img src="image/WhatsApp Image 2026-12-01 at 14.01.11.jpeg" alt="logo de la page">
+        <p>CONTACTER-NOUS  |  A PROPOS DE NOUS  |  SERVICES ET  COM</p>
+        <img src="image/WhatsApp Image 2026-12-01 at 14.01.11.jpeg" alt="logo de la page">
+    </footer>
+    <script src="registre.js"></script> 
+</body>
+</html>
